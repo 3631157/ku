@@ -101,8 +101,6 @@ rtsp://123.147.113.84:554/04000001/01000000004000000000000000000365?AuthInfo=xxx
 rtsp://123.147.113.84:554/04000001/01000000004000000000000000000376?AuthInfo=xxx&userid=
 #EXTINF:-1 tvg-name="重庆新闻" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/重庆新闻.png",重庆新闻
 rtsp://123.147.113.84:554/04000001/01000000004000000000000000000367?AuthInfo=xxx&userid=
-#EXTINF:-1 tvg-name="重庆移动" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/重庆移动.png",重庆移动
-rtsp://123.147.113.84:554/04000001/01000000004000000000000000000384?AuthInfo=xxx&userid=
 #EXTINF:-1 tvg-name="重庆影视剧" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/重庆影视.png",重庆影视剧
 rtsp://123.147.113.84:554/04000001/01000000004000000000000000000372?AuthInfo=xxx&userid=
 #EXTINF:-1 tvg-name="重庆娱乐" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/重庆文体娱乐.png",重庆娱乐
@@ -113,7 +111,7 @@ rtsp://123.147.113.84:554/04000001/01000000004000000000000000000232?AuthInfo=xxx
 rtsp://123.147.113.84:554/04000001/01000000004000000000000000000436?AuthInfo=xxx&userid=
 #EXTINF:-1 tvg-name="东南卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/东南卫视.png",东南卫视
 rtsp://123.147.113.84:554/04000001/01000000004000000000000000000379?AuthInfo=xxx&userid=
-#EXTINF:-1 tvg-name="广东嘉佳卡通 SD" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/嘉佳卡通.png",广东嘉佳卡通 SD
+#EXTINF:-1 tvg-name="广东嘉佳卡通 SD" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/嘉佳卡通.png",嘉佳卡通 SD
 rtsp://123.147.113.84:554/04000001/01000000004000000000000000000386?AuthInfo=xxx&userid=
 #EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/广东卫视.png",广东卫视
 rtsp://123.147.113.84:554/04000001/01000000004000000000000000000221?AuthInfo=xxx&userid=
@@ -127,7 +125,7 @@ rtsp://123.147.113.84:554/04000001/01000000004000000000000000000429?AuthInfo=xxx
 rtsp://123.147.113.84:554/04000001/01000000004000000000000000000340?AuthInfo=xxx&userid=
 #EXTINF:-1 tvg-name="海南卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/海南卫视.png",海南卫视
 rtsp://123.147.113.84:554/04000001/01000000004000000000000000000385?AuthInfo=xxx&userid=
-#EXTINF:-1 tvg-name="杭州求索纪录" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/求索纪录.png",杭州求索纪录
+#EXTINF:-1 tvg-name="杭州求索纪录" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/求索纪录.png",求索纪录
 rtsp://123.147.113.84:554/04000001/01000000004000000000000000000397?AuthInfo=xxx&userid=
 #EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河北卫视.png",河北卫视
 rtsp://123.147.113.84:554/04000001/01000000004000000000000000000341?AuthInfo=xxx&userid=
@@ -139,8 +137,6 @@ rtsp://123.147.113.84:554/04000001/01000000004000000000000000000227?AuthInfo=xxx
 rtsp://123.147.113.84:554/04000001/01000000004000000000000000000396?AuthInfo=xxx&userid=
 #EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/湖北卫视.png",湖北卫视
 rtsp://123.147.113.84:554/04000001/01000000004000000000000000000222?AuthInfo=xxx&userid=
-#EXTINF:-1 tvg-name="湖南茶频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/茶.png",湖南茶频道
-rtsp://123.147.113.84:554/04000001/01000000004000000000000000000395?AuthInfo=xxx&userid=
 #EXTINF:-1 tvg-name="湖南金鹰卡通 SD" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/湖南金鹰卡通.png",湖南金鹰卡通 SD
 rtsp://123.147.113.84:554/04000001/01000000004000000000000000000162?AuthInfo=xxx&userid=
 #EXTINF:-1 tvg-name="湖南快乐垂钓" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/快乐垂钓.png",湖南快乐垂钓
@@ -203,9 +199,9 @@ rtsp://123.147.113.84:554/04000001/01000000004000000000000000000149?AuthInfo=xxx
 rtsp://123.147.113.84:554/04000001/01000000004000000000000000000148?AuthInfo=xxx&userid=
 #EXTINF:-1 tvg-name="IPTV8+ SD" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/IPTV8+.png",IPTV8+ SD
 rtsp://123.147.113.84:554/04000001/01000000004000000000000000000147?AuthInfo=xxx&userid=
-#EXTINF:-1 tvg-name="JJ斗地主" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/足频道.png",JJ斗地主
+#EXTINF:-1 tvg-name="JJ斗地主" tvg-logo="https://epg.v1.mk/logo/JJ斗地主.png",JJ斗地主
 https://mursor.ottiptv.cc/huya/152698
-#EXTINF:-1 tvg-name="JJ斗地主精选" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/足道.png",JJ斗地主精选
+#EXTINF:-1 tvg-name="JJ斗地主精选" tvg-logo="https://epg.v1.mk/logo/JJ斗地主.png",JJ斗地主精选
 https://mursor.ottiptv.cc/huya/30814431
-#EXTINF:-1 tvg-name="JJ麻将" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/足道.png",JJ麻将
+#EXTINF:-1 tvg-name="JJ麻将" tvg-logo="https://epg.v1.mk/logo/JJ斗地主.png",JJ麻将
 https://mursor.ottiptv.cc/huya/28511836
