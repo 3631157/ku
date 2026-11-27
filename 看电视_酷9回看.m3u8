@@ -1,0 +1,135 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="1" tvg-name="CCTV-1高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111001/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",CCTV-1高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111001/1.m3u8
+#EXTINF:-1 tvg-id="2" tvg-name="CCTV-2高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111002/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",CCTV-2高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111002/1.m3u8
+#EXTINF:-1 tvg-id="3" tvg-name="CCTV-3 高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111057/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",CCTV-3 高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111057/1.m3u8
+#EXTINF:-1 tvg-id="4" tvg-name="CCTV-4高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111003/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",CCTV-4高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111003/1.m3u8
+#EXTINF:-1 tvg-id="5" tvg-name="CCTV-5 高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111058/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",CCTV-5 高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111058/1.m3u8
+#EXTINF:-1 tvg-id="6" tvg-name="CCTV-6 高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111059/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",CCTV-6 高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111059/1.m3u8
+#EXTINF:-1 tvg-id="7" tvg-name="CCTV-7高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111004/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",CCTV-7高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111004/1.m3u8
+#EXTINF:-1 tvg-id="8" tvg-name="CCTV-8 高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111060/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",CCTV-8 高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111060/1.m3u8
+#EXTINF:-1 tvg-id="9" tvg-name="CCTV-9高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111005/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",CCTV-9高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111005/1.m3u8
+#EXTINF:-1 tvg-id="10" tvg-name="CCTV-10高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111006/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",CCTV-10高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111006/1.m3u8
+#EXTINF:-1 tvg-id="11" tvg-name="CCTV-11高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111007/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",CCTV-11高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111007/1.m3u8
+#EXTINF:-1 tvg-id="12" tvg-name="CCTV-12高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111008/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",CCTV-12高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111008/1.m3u8
+#EXTINF:-1 tvg-id="13" tvg-name="CCTV-13高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111009/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",CCTV-13高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111009/1.m3u8
+#EXTINF:-1 tvg-id="14" tvg-name="CCTV-14高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111010/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",CCTV-14高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111010/1.m3u8
+#EXTINF:-1 tvg-id="15" tvg-name="CCTV-15高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111011/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",CCTV-15高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111011/1.m3u8
+#EXTINF:-1 tvg-id="17" tvg-name="CCTV-17高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111012/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",CCTV-17高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111012/1.m3u8
+#EXTINF:-1 tvg-id="18" tvg-name="CCTV-5+" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111061/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",CCTV-5+
+http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111061/1.m3u8
+#EXTINF:-1 tvg-id="19" tvg-name="重庆卫视高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111013/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",重庆卫视高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111013/1.m3u8
+#EXTINF:-1 tvg-id="20" tvg-name="重庆新闻高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111014/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",重庆新闻高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111014/1.m3u8
+#EXTINF:-1 tvg-id="21" tvg-name="重庆影视剧高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111015/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",重庆影视剧高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111015/1.m3u8
+#EXTINF:-1 tvg-id="22" tvg-name="重庆社会与法高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111016/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",重庆社会与法高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111016/1.m3u8
+#EXTINF:-1 tvg-id="23" tvg-name="重庆红岩文化高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111017/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",重庆红岩文化高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111017/1.m3u8
+#EXTINF:-1 tvg-id="24" tvg-name="重庆娱乐高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111018/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",重庆娱乐高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111018/1.m3u8
+#EXTINF:-1 tvg-id="25" tvg-name="重庆新农村高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111019/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",重庆新农村高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111019/1.m3u8
+#EXTINF:-1 tvg-id="26" tvg-name="重庆少儿高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111020/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",重庆少儿高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111020/1.m3u8
+#EXTINF:-1 tvg-id="27" tvg-name="CQTV红叶高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111021/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",CQTV红叶高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111021/1.m3u8
+#EXTINF:-1 tvg-id="28" tvg-name="重庆汽摩高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111022/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",重庆汽摩高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111022/1.m3u8
+#EXTINF:-1 tvg-id="31" tvg-name="江苏卫视高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111026/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",江苏卫视高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111026/1.m3u8
+#EXTINF:-1 tvg-id="32" tvg-name="浙江卫视高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111027/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",浙江卫视高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111027/1.m3u8
+#EXTINF:-1 tvg-id="33" tvg-name="东方卫视高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111028/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",东方卫视高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111028/1.m3u8
+#EXTINF:-1 tvg-id="34" tvg-name="湖南卫视高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111047/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",湖南卫视高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111047/1.m3u8
+#EXTINF:-1 tvg-id="35" tvg-name="深圳卫视高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111029/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",深圳卫视高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111029/1.m3u8
+#EXTINF:-1 tvg-id="36" tvg-name="北京卫视高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111030/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",北京卫视高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111030/1.m3u8
+#EXTINF:-1 tvg-id="37" tvg-name="山东卫视高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111031/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",山东卫视高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111031/1.m3u8
+#EXTINF:-1 tvg-id="38" tvg-name="天津卫视高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111032/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",天津卫视高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111032/1.m3u8
+#EXTINF:-1 tvg-id="39" tvg-name="贵州卫视高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111033/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",贵州卫视高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111033/1.m3u8
+#EXTINF:-1 tvg-id="40" tvg-name="四川卫视高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111034/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",四川卫视高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111034/1.m3u8
+#EXTINF:-1 tvg-id="41" tvg-name="黑龙江卫视高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111037/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",黑龙江卫视高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111037/1.m3u8
+#EXTINF:-1 tvg-id="42" tvg-name="安徽卫视高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111038/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",安徽卫视高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111038/1.m3u8
+#EXTINF:-1 tvg-id="43" tvg-name="江西卫视高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111040/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",江西卫视高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111040/1.m3u8
+#EXTINF:-1 tvg-id="44" tvg-name="湖北卫视高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111041/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",湖北卫视高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111041/1.m3u8
+#EXTINF:-1 tvg-id="45" tvg-name="海南卫视高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111042/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",海南卫视高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111042/1.m3u8
+#EXTINF:-1 tvg-id="46" tvg-name="东南卫视高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111044/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",东南卫视高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111044/1.m3u8
+#EXTINF:-1 tvg-id="47" tvg-name="辽宁卫视高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111045/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",辽宁卫视高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111045/1.m3u8
+#EXTINF:-1 tvg-id="48" tvg-name="广东卫视高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111048/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",广东卫视高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111048/1.m3u8
+#EXTINF:-1 tvg-id="50" tvg-name="河北卫视高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111050/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",河北卫视高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111050/1.m3u8
+#EXTINF:-1 tvg-id="51" tvg-name="吉林卫视高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111056/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",吉林卫视高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111056/1.m3u8
+#EXTINF:-1 tvg-id="52" tvg-name="陕西卫视" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111043/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",陕西卫视
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111043/1.m3u8
+#EXTINF:-1 tvg-id="53" tvg-name="河南卫视" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111049/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",河南卫视
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111049/1.m3u8
+#EXTINF:-1 tvg-id="54" tvg-name="内蒙古卫视" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111046/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",内蒙古卫视
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111046/1.m3u8
+#EXTINF:-1 tvg-id="55" tvg-name="宁夏卫视" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111051/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",宁夏卫视
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111051/1.m3u8
+#EXTINF:-1 tvg-id="56" tvg-name="甘肃卫视高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111052/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",甘肃卫视高清
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111052/1.m3u8
+#EXTINF:-1 tvg-id="57" tvg-name="青海卫视" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111053/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",青海卫视
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111053/1.m3u8
+#EXTINF:-1 tvg-id="58" tvg-name="新疆卫视" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111054/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",新疆卫视
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111054/1.m3u8
+#EXTINF:-1 tvg-id="59" tvg-name="西藏卫视" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111055/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",西藏卫视
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111055/1.m3u8
+#EXTINF:-1 tvg-id="60" tvg-name="云南卫视" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111035/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",云南卫视
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111035/1.m3u8
+#EXTINF:-1 tvg-id="61" tvg-name="广西卫视" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111036/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",广西卫视
+http://ltccq.cqa.bcs.ottcn.com:80/000000001777/400000000100111036/1.m3u8
+#EXTINF:-1 tvg-id="62" tvg-name="山西卫视" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111039/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",山西卫视
+http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111039/1.m3u8
+#EXTINF:-1 tvg-id="63" tvg-name="CETV-1高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111064/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",CETV-1高清
+http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111064/1.m3u8
+#EXTINF:-1 tvg-id="64" tvg-name="CETV-4高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111063/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",CETV-4高清
+http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111063/1.m3u8
+#EXTINF:-1 tvg-id="65" tvg-name="山东教育高清" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111065/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",山东教育高清
+http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111065/1.m3u8
+#EXTINF:-1 tvg-id="66" tvg-name="卡酷少儿" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111066/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",卡酷少儿
+http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111066/1.m3u8
+#EXTINF:-1 tvg-id="68" tvg-name="嘉佳卡通" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111072/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",嘉佳卡通
+http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111072/1.m3u8
+#EXTINF:-1 tvg-id="70" tvg-name="CGTN" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111070/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",CGTN
+http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111070/1.m3u8
+#EXTINF:-1 tvg-id="71" tvg-name="精彩影视" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111067/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",精彩影视
+http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111067/1.m3u8
+#EXTINF:-1 tvg-id="72" tvg-name="求索纪录" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111068/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",求索纪录
+http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111068/1.m3u8
+#EXTINF:-1 tvg-id="73" tvg-name="高尔夫网球HD" group-title="重庆移动IPTV" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com:80/000000002777/400000000100111069/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",高尔夫网球HD
+http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111069/1.m3u8
