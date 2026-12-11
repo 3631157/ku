@@ -20,7 +20,7 @@ http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111060/1.m3u8
 #EXTINF:-1 tvg-id="10" tvg-name="CCTV-9" group-title="央视" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002777/400000000100111005/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",CCTV-9
 http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111005/1.m3u8
 #EXTINF:-1 tvg-id="11" tvg-name="CCTV-9(英)" group-title="央视" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111053/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",CCTV-9(英)
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111053/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111053/1.m3u8
 #EXTINF:-1 tvg-id="12" tvg-name="CCTV-10" group-title="央视" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002777/400000000100111006/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",CCTV-10
 http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111006/1.m3u8
 #EXTINF:-1 tvg-id="13" tvg-name="CCTV-11" group-title="央视" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002777/400000000100111007/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",CCTV-11
@@ -34,13 +34,13 @@ http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111010/1.m3u8
 #EXTINF:-1 tvg-id="17" tvg-name="CCTV-15" group-title="央视" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002777/400000000100111011/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",CCTV-15
 http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111011/1.m3u8
 #EXTINF:-1 tvg-id="18" tvg-name="CCTV-16" group-title="央视" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111091/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",CCTV-16
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111091/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111091/1.m3u8
 #EXTINF:-1 tvg-id="19" tvg-name="CCTV-16 4K" group-title="央视" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111092/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",CCTV-16 4K
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111092/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111092/1.m3u8
 #EXTINF:-1 tvg-id="20" tvg-name="CCTV-17" group-title="央视" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002777/400000000100111012/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",CCTV-17
 http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111012/1.m3u8
 #EXTINF:-1 tvg-id="21" tvg-name="央视4K" group-title="央视" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111130/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",央视4K
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111130/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111130/1.m3u8
 #EXTINF:-1 tvg-id="22" tvg-name="CGTN" group-title="央视" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002777/400000000100111070/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",CGTN
 http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111070/1.m3u8
 #EXTINF:-1 tvg-id="23" tvg-name="重庆卫视" group-title="卫视" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002777/400000000100111013/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",重庆卫视
@@ -108,13 +108,13 @@ http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111036/1.m3u8
 #EXTINF:-1 tvg-id="54" tvg-name="山西卫视" group-title="卫视" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002777/400000000100111039/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",山西卫视
 http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111039/1.m3u8
 #EXTINF:-1 tvg-id="55" tvg-name="康巴卫视" group-title="卫视" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/1000000005000266002/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",康巴卫视
-http://ltccq.cqa.bcs.ottcn.com/000000001777/1000000005000266002/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/1000000005000266002/1.m3u8
 #EXTINF:-1 tvg-id="56" tvg-name="兵团卫视" group-title="卫视" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/1000000005000266005/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",兵团卫视
-http://ltccq.cqa.bcs.ottcn.com/000000001777/1000000005000266005/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/1000000005000266005/1.m3u8
 #EXTINF:-1 tvg-id="57" tvg-name="厦门卫视" group-title="卫视" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/1000000005000266006/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",厦门卫视
-http://ltccq.cqa.bcs.ottcn.com/000000001777/1000000005000266006/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/1000000005000266006/1.m3u8
 #EXTINF:-1 tvg-id="58" tvg-name="延边卫视" group-title="卫视" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/1000000005000266008/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",延边卫视
-http://ltccq.cqa.bcs.ottcn.com/000000001777/1000000005000266008/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/1000000005000266008/1.m3u8
 #EXTINF:-1 tvg-id="59" tvg-name="重庆新闻" group-title="重庆本地" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002777/400000000100111014/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",重庆新闻
 http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111014/1.m3u8
 #EXTINF:-1 tvg-id="60" tvg-name="重庆影视剧" group-title="重庆本地" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002777/400000000100111015/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",重庆影视剧
@@ -140,136 +140,136 @@ http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111063/1.m3u8
 #EXTINF:-1 tvg-id="70" tvg-name="山东教育" group-title="教育" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002777/400000000100111065/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",山东教育
 http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111065/1.m3u8
 #EXTINF:-1 tvg-id="71" tvg-name="CETV-2" group-title="教育" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111100/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",CETV-2
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111100/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111100/1.m3u8
 #EXTINF:-1 tvg-id="72" tvg-name="卡酷少儿" group-title="少儿" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002777/400000000100111066/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",卡酷少儿
 http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111066/1.m3u8
 #EXTINF:-1 tvg-id="73" tvg-name="嘉佳卡通" group-title="少儿" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002777/400000000100111072/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",嘉佳卡通
 http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111072/1.m3u8
 #EXTINF:-1 tvg-id="74" tvg-name="金鹰卡通" group-title="少儿" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111044/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",金鹰卡通
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111044/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111044/1.m3u8
 #EXTINF:-1 tvg-id="75" tvg-name="优漫卡通" group-title="少儿" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111047/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",优漫卡通
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111047/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111047/1.m3u8
 #EXTINF:-1 tvg-id="76" tvg-name="黑莓动画" group-title="少儿" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111054/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",黑莓动画
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111054/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111054/1.m3u8
 #EXTINF:-1 tvg-id="77" tvg-name="爱幼教" group-title="少儿" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/6000000006000180630/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",爱幼教
-http://ltccq.cqa.bcs.ottcn.com/000000001777/6000000006000180630/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/6000000006000180630/1.m3u8
 #EXTINF:-1 tvg-id="78" tvg-name="爱玩具" group-title="少儿" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/6000000006000220630/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",爱玩具
-http://ltccq.cqa.bcs.ottcn.com/000000001777/6000000006000220630/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/6000000006000220630/1.m3u8
 #EXTINF:-1 tvg-id="79" tvg-name="爱动漫" group-title="少儿" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/6000000006000280630/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",爱动漫
-http://ltccq.cqa.bcs.ottcn.com/000000001777/6000000006000280630/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/6000000006000280630/1.m3u8
 #EXTINF:-1 tvg-id="80" tvg-name="睛彩青少" group-title="少儿" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111101/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",睛彩青少
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111101/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111101/1.m3u8
 #EXTINF:-1 tvg-id="81" tvg-name="高尔夫网球HD" group-title="体育" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002777/400000000100111069/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",高尔夫网球HD
 http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111069/1.m3u8
 #EXTINF:-1 tvg-id="82" tvg-name="超级体育" group-title="体育" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111004/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",超级体育
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111004/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111004/1.m3u8
 #EXTINF:-1 tvg-id="83" tvg-name="哒啵赛事" group-title="体育" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111055/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",哒啵赛事
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111055/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111055/1.m3u8
 #EXTINF:-1 tvg-id="84" tvg-name="精品体育" group-title="体育" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111074/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",精品体育
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111074/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111074/1.m3u8
 #EXTINF:-1 tvg-id="85" tvg-name="爱体育" group-title="体育" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/6000000006000290630/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",爱体育
-http://ltccq.cqa.bcs.ottcn.com/000000001777/6000000006000290630/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/6000000006000290630/1.m3u8
 #EXTINF:-1 tvg-id="86" tvg-name="爱赛车" group-title="体育" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/6000000006000240630/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",爱赛车
-http://ltccq.cqa.bcs.ottcn.com/000000001777/6000000006000240630/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/6000000006000240630/1.m3u8
 #EXTINF:-1 tvg-id="87" tvg-name="睛彩篮球" group-title="体育" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111093/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",睛彩篮球
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111093/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111093/1.m3u8
 #EXTINF:-1 tvg-id="88" tvg-name="睛彩竞技" group-title="体育" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111094/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",睛彩竞技
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111094/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111094/1.m3u8
 #EXTINF:-1 tvg-id="89" tvg-name="精彩影视" group-title="影视轮播" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002777/400000000100111067/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",精彩影视
 http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111067/1.m3u8
 #EXTINF:-1 tvg-id="90" tvg-name="超级综艺" group-title="影视轮播" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111002/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",超级综艺
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111002/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111002/1.m3u8
 #EXTINF:-1 tvg-id="91" tvg-name="超级电影" group-title="影视轮播" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111006/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",超级电影
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111006/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111006/1.m3u8
 #EXTINF:-1 tvg-id="92" tvg-name="超级电视剧" group-title="影视轮播" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111008/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",超级电视剧
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111008/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111008/1.m3u8
 #EXTINF:-1 tvg-id="93" tvg-name="古装剧场" group-title="影视轮播" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111056/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",古装剧场
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111056/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111056/1.m3u8
 #EXTINF:-1 tvg-id="94" tvg-name="动作电影" group-title="影视轮播" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111057/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",动作电影
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111057/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111057/1.m3u8
 #EXTINF:-1 tvg-id="95" tvg-name="军旅剧场" group-title="影视轮播" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111058/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",军旅剧场
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111058/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111058/1.m3u8
 #EXTINF:-1 tvg-id="96" tvg-name="家庭剧场" group-title="影视轮播" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111059/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",家庭剧场
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111059/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111059/1.m3u8
 #EXTINF:-1 tvg-id="97" tvg-name="惊悚悬疑" group-title="影视轮播" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111060/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",惊悚悬疑
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111060/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111060/1.m3u8
 #EXTINF:-1 tvg-id="98" tvg-name="热播精选" group-title="影视轮播" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111061/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",热播精选
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111061/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111061/1.m3u8
 #EXTINF:-1 tvg-id="99" tvg-name="精品综合" group-title="影视轮播" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111063/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",精品综合
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111063/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111063/1.m3u8
 #EXTINF:-1 tvg-id="100" tvg-name="黑莓电影" group-title="影视轮播" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111064/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",黑莓电影
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111064/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111064/1.m3u8
 #EXTINF:-1 tvg-id="101" tvg-name="爱情喜剧" group-title="影视轮播" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111065/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",爱情喜剧
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111065/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111065/1.m3u8
 #EXTINF:-1 tvg-id="102" tvg-name="精品大剧" group-title="影视轮播" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111066/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",精品大剧
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111066/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111066/1.m3u8
 #EXTINF:-1 tvg-id="103" tvg-name="谍战大剧" group-title="影视轮播" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111067/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",谍战大剧
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111067/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111067/1.m3u8
 #EXTINF:-1 tvg-id="104" tvg-name="烽烟剧场" group-title="影视轮播" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111070/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",烽烟剧场
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111070/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111070/1.m3u8
 #EXTINF:-1 tvg-id="105" tvg-name="爱谍战" group-title="影视轮播" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/6000000006000070630/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",爱谍战
-http://ltccq.cqa.bcs.ottcn.com/000000001777/6000000006000070630/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/6000000006000070630/1.m3u8
 #EXTINF:-1 tvg-id="106" tvg-name="爱科幻" group-title="影视轮播" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/6000000006000020630/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",爱科幻
-http://ltccq.cqa.bcs.ottcn.com/000000001777/6000000006000020630/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/6000000006000020630/1.m3u8
 #EXTINF:-1 tvg-id="107" tvg-name="爱喜剧" group-title="影视轮播" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/6000000006000010630/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",爱喜剧
-http://ltccq.cqa.bcs.ottcn.com/000000001777/6000000006000010630/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/6000000006000010630/1.m3u8
 #EXTINF:-1 tvg-id="108" tvg-name="爱悬疑" group-title="影视轮播" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/6000000006000050630/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",爱悬疑
-http://ltccq.cqa.bcs.ottcn.com/000000001777/6000000006000050630/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/6000000006000050630/1.m3u8
 #EXTINF:-1 tvg-id="109" tvg-name="爱院线" group-title="影视轮播" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/6000000006000030630/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",爱院线
-http://ltccq.cqa.bcs.ottcn.com/000000001777/6000000006000030630/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/6000000006000030630/1.m3u8
 #EXTINF:-1 tvg-id="110" tvg-name="爱浪漫" group-title="影视轮播" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/6000000006000040630/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",爱浪漫
-http://ltccq.cqa.bcs.ottcn.com/000000001777/6000000006000040630/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/6000000006000040630/1.m3u8
 #EXTINF:-1 tvg-id="111" tvg-name="欢乐剧场" group-title="影视轮播" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111098/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",欢乐剧场
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111098/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111098/1.m3u8
 #EXTINF:-1 tvg-id="112" tvg-name="求索纪录" group-title="纪实生活" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002777/400000000100111068/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",求索纪录
 http://ltccq.cqa.bcs.ottcn.com/000000001777/400000000100111068/1.m3u8
 #EXTINF:-1 tvg-id="113" tvg-name="党建" group-title="纪实生活" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111099/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",党建
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111099/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111099/1.m3u8
 #EXTINF:-1 tvg-id="114" tvg-name="军事评论" group-title="纪实生活" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111068/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",军事评论
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111068/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111068/1.m3u8
 #EXTINF:-1 tvg-id="115" tvg-name="农业致富" group-title="纪实生活" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111069/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",农业致富
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111069/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111069/1.m3u8
 #EXTINF:-1 tvg-id="116" tvg-name="怡伴健康" group-title="纪实生活" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111071/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",怡伴健康
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111071/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111071/1.m3u8
 #EXTINF:-1 tvg-id="117" tvg-name="潮妈辣婆" group-title="纪实生活" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111075/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",潮妈辣婆
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111075/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111075/1.m3u8
 #EXTINF:-1 tvg-id="118" tvg-name="北京纪实" group-title="纪实生活" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111076/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",北京纪实
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111076/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111076/1.m3u8
 #EXTINF:-1 tvg-id="119" tvg-name="金鹰纪实" group-title="纪实生活" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111078/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",金鹰纪实
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111078/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111078/1.m3u8
 #EXTINF:-1 tvg-id="120" tvg-name="炫舞未来" group-title="纪实生活" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111081/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",炫舞未来
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111081/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111081/1.m3u8
 #EXTINF:-1 tvg-id="121" tvg-name="中国功夫" group-title="纪实生活" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111082/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",中国功夫
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111082/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111082/1.m3u8
 #EXTINF:-1 tvg-id="122" tvg-name="家电食品" group-title="纪实生活" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111085/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",家电食品
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111085/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111085/1.m3u8
 #EXTINF:-1 tvg-id="123" tvg-name="康养保健" group-title="纪实生活" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111088/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",康养保健
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111088/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111088/1.m3u8
 #EXTINF:-1 tvg-id="124" tvg-name="营养饮食" group-title="纪实生活" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111086/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",营养饮食
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111086/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111086/1.m3u8
 #EXTINF:-1 tvg-id="125" tvg-name="银发生活" group-title="纪实生活" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111089/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",银发生活
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111089/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111089/1.m3u8
 #EXTINF:-1 tvg-id="126" tvg-name="文化收藏" group-title="纪实生活" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111084/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",文化收藏
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111084/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111084/1.m3u8
 #EXTINF:-1 tvg-id="127" tvg-name="精品家居" group-title="纪实生活" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111087/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",精品家居
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111087/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111087/1.m3u8
 #EXTINF:-1 tvg-id="128" tvg-name="爱奇谈" group-title="纪实生活" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/6000000006000270630/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",爱奇谈
-http://ltccq.cqa.bcs.ottcn.com/000000001777/6000000006000270630/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/6000000006000270630/1.m3u8
 #EXTINF:-1 tvg-id="129" tvg-name="4K专区" group-title="纪实生活" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/6000000003000004748/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",4K专区
-http://ltccq.cqa.bcs.ottcn.com/000000001777/6000000003000004748/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/6000000003000004748/1.m3u8
 #EXTINF:-1 tvg-id="130" tvg-name="爱旅行" group-title="纪实生活" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/6000000006000250630/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",爱旅行
-http://ltccq.cqa.bcs.ottcn.com/000000001777/6000000006000250630/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/6000000006000250630/1.m3u8
 #EXTINF:-1 tvg-id="131" tvg-name="爱科学" group-title="纪实生活" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/6000000006000160630/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",爱科学
-http://ltccq.cqa.bcs.ottcn.com/000000001777/6000000006000160630/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/6000000006000160630/1.m3u8
 #EXTINF:-1 tvg-id="132" tvg-name="阿拉伯语频道" group-title="纪实生活" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/1000000006000280001/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",阿拉伯语频道
-http://ltccq.cqa.bcs.ottcn.com/000000001777/1000000006000280001/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/1000000006000280001/1.m3u8
 #EXTINF:-1 tvg-id="133" tvg-name="中国国际电视台西班牙语频道" group-title="纪实生活" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/1000000006000280002/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",中国国际电视台西班牙语频道
-http://ltccq.cqa.bcs.ottcn.com/000000001777/1000000006000280002/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/1000000006000280002/1.m3u8
 #EXTINF:-1 tvg-id="134" tvg-name="法语频道" group-title="纪实生活" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/1000000006000280003/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",法语频道
-http://ltccq.cqa.bcs.ottcn.com/000000001777/1000000006000280003/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/1000000006000280003/1.m3u8
 #EXTINF:-1 tvg-id="135" tvg-name="俄语频道" group-title="纪实生活" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/1000000006000280004/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",俄语频道
-http://ltccq.cqa.bcs.ottcn.com/000000001777/1000000006000280004/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/1000000006000280004/1.m3u8
 #EXTINF:-1 tvg-id="136" tvg-name="健康养生" group-title="纪实生活" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111104/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",健康养生
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111104/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111104/1.m3u8
 #EXTINF:-1 tvg-id="137" tvg-name="睛彩广场舞" group-title="纪实生活" catchup="default" catchup-days="7" catchup-source="http://ltccq.cqa.bcs.ottcn.com/000000002666/100000000100111111/1.m3u8?livemode=4&starttime=${(b)yyyyMMddHHmmss}&endtime=${(e)yyyyMMddHHmmss}",睛彩广场舞
-http://ltccq.cqa.bcs.ottcn.com/000000001777/100000000100111111/1.m3u8
+http://ltccq.cqa.bcs.ottcn.com/000000001666/100000000100111111/1.m3u8
